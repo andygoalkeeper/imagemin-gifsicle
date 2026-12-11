@@ -26,7 +26,7 @@
 	],
 	"dependencies": {
 		"exec-buffer": "^3.0.0",
-		"gifsicle": "https://github.com/andygoalkeeper/gifsicle-bin#3574a90f33d18b75a2462ce694a8903926b73dea",
+		"gifsicle": "https://github.com/andygoalkeeper/gifsicle-bin#24b014c335ed6273168175d582be3a0c04db0244",
 		"is-gif": "^3.0.0"
 	},
 	"devDependencies": {
